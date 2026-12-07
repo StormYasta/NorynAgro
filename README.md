@@ -12,6 +12,12 @@ A versão atual foi reorganizada para um público menos técnico, com **tema cla
 
 A ideia continua sendo começar com dados simulados e lançamento manual, validar a experiência do produto e depois conectar sensores reais via LoRa/Raspberry Pi.
 
+## Demonstração online
+
+Acesse https://stormyasta.github.io/NorynAgro/ . O GitHub Pages serve a interface de `public/` a partir do `index.html` da raiz. As leituras, as movimentações simuladas de estoque e os metadados de documentos são armazenados no navegador (localStorage), sem conexão com o servidor. Os documentos não são enviados; apenas seus metadados são registrados. Use dados fictícios.
+
+Para publicar: Settings > Pages > Deploy from a branch > main > / (root).
+
 ## Como rodar
 
 Requisitos:
