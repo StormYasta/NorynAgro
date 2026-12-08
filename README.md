@@ -105,3 +105,6 @@ Exemplo para piquete:
 ## Próximo passo técnico
 
 Os módulos de estoque, documentos, planejamento, ranking e piquetes ainda usam dados de demonstração no frontend. O próximo passo é transformar essas áreas em entidades persistidas na API, com endpoints próprios e banco de dados simples.
+## Rebanho e interface mobile
+
+A página `public/herd.html` inclui cadastro e edição por brinco, categorias, lotes, produção individual, saúde, reprodução e histórico de ocorrências. Os registros do rebanho são demonstrativos e ficam em localStorage, inclusive quando a interface é servida pelo Node.js; não são sincronizados com o backend nem representam todo o rebanho do painel. A navegação mobile usa barra inferior e os grids se adaptam à largura disponível.
